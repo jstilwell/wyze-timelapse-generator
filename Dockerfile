@@ -2,7 +2,7 @@
 # Static ffmpeg/ffprobe: grabs the snapshots, builds the videos, and validates both.
 FROM mwader/static-ffmpeg:9.0.2-1@sha256:f5d100184884eb3e82b0eb14bb5ebf98da99826ac824989720297fb9ef21c822 AS ffmpeg
 
-FROM ghcr.io/astral-sh/uv:0.13.7-python3.13-trixie-slim@sha256:6ff812e34a0e14b4b8bc9ddf25e77b3e16bac6e0c4d9b67641f40366fa382d4c
+FROM ghcr.io/astral-sh/uv:0.13.11-python3.13-trixie-slim@sha256:0d5be3897ce6466cace2b84cc82f594118b06b781a31d562473d5be92b805715
 
 COPY --from=ffmpeg /ffmpeg /ffprobe /usr/local/bin/
 
